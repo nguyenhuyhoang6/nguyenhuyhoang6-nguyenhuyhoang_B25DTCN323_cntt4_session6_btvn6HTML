@@ -1,0 +1,47 @@
+.title_1{
+    color:#0F766E;
+    background-color:#CCFBF1 ;
+
+}
+.title_2{
+    color:#0116a1;
+    text-decoration: none;
+
+}
+.title_3{
+    background-color: #E0F2FE;
+    font-weight: 800 ;
+}
+.img{
+    text-align: center;
+}
+.head_1{
+    color:#075985;
+    background-color: #BAE6FD;
+}
+.body_1:hover{
+    background-color: #E0F2FE;
+
+}
+.bg_body{
+    background-color: #F0F9FF;
+}
+.bg_h2{
+    background-color: white;
+}
+.ul_1:hover{
+    background-color: #DBEAFE;
+    color:blue
+}
+.footer_1{
+    background-color: #0F766E;
+    color:white;
+}
+.cl_h2{
+    color:#155E75;
+}
+.submit_1:hover{
+    background-color: #0F766E;
+    color:white;
+
+}
